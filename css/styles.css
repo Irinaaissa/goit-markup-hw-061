@@ -1,0 +1,44 @@
+:root {
+    --primary-color: #434455;
+    --secondary-color: #ffffff;
+    --background-color: #4D5AE5;
+    --link-color: #404BBF;
+    --text-color: #2E2F42;
+
+}
+
+
+body {
+    background-color: var(--secondary-color);
+    font-family: Roboto;
+}
+
+/*  main */
+.title {
+    background-color: var(--primary-color);
+    height: 432px;
+    text-align: center;
+}
+
+h1 {
+    color: var(--secondary-color);
+    margin: 0 auto;
+    width: 216px;
+    padding-top: 72px;
+    font-size: 36px;
+    line-height: 40px;
+}
+
+.button {
+    background-color: var(--background-color);
+    width: 169px;
+    height: 56px;
+    margin: 72px auto 0;
+    color: var(--secondary-color);
+    border: none;
+    border-radius: 4px;
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+}
