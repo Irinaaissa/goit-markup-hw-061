@@ -1,122 +1,296 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Html&css</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/css/styles.css">
-</head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
 
-<body>
+  <body>
     <!---------------------- header -->
-    <header>
+    <header class="header-container container">
+      <button class="form-button-header" type="button">
+        <svg class="menu-black" width="24" height="24" aria-label="mobile menu">
+          <use href="./images/icon/symbol-defs.svg#icon-burger-menu"></use>
+        </svg>
+      </button>
+      <div class="header">
         <a href="./index.html">Web <span>Studio</span></a>
-        <button type="button"></button>
-        <nav>
-            <ul>
-                <li>
-                    <a href="">Studio</a>
-                </li>
-                <li>
-                    <a href="">Portfolio</a>
-                </li>
-                <li>
-                    <a href="">Contacts</a>
-                </li>
-            </ul>
+        <nav class="nav">
+          <ul class="header-link">
+            <li>
+              <a href="">Studio</a>
+            </li>
+            <li>
+              <a href="">Portfolio</a>
+            </li>
+            <li>
+              <a href="">Contacts</a>
+            </li>
+          </ul>
         </nav>
-        <address>
-            <ul>
-                <li>
-                    <a href="tel:+11 (000) 111-11-11">+11 (000) 111-11-11</a>
-                </li>
-                <li>
-                    <a href="mailto:info@devstudio.com">info@devstudio.com</a>
-                </li>
-            </ul>
+        <address class="address">
+          <ul class="header-link">
+            <li>
+              <a href="tel:+11 (000) 111-11-11">+11 (000) 111-11-11</a>
+            </li>
+            <li>
+              <a href="mailto:info@devstudio.com">info@devstudio.com</a>
+            </li>
+          </ul>
         </address>
+      </div>
     </header>
     <!-- ------------------------------main -->
     <main>
-        <section class="title">
-            
-            <h1>Effective Solutions for Your Business</h1>
-            
-            <button class="button" tupe="button">Order Service</button>
-        </section>
-        <section>
-            <ul class="icon-list">
-                <li>
-                    <svg class="icon">
-                        <use href = "./images/symbol-defs.svg#icon-astronaut">
+      <section class="title">
+        <h1>Effective Solutions for Your Business</h1>
 
-                        </use>
+        <button class="button" tupe="button">Order Service</button>
+      </section>
+      <section class="container-description-my">
+        <ul class="icon-list container">
+          <li class="icon-list-my">
+            <div class="icons-description">
+              <svg class="icon" width="64" height="64">
+                <use href="./images/icon/symbol-defs.svg#icon-astronaut"></use>
+              </svg>
+            </div>
+            <h2>Strategy</h2>
+            <p class="text">
+              Our goal is to identify the business problem to walk away with the
+              perfect and creative solution.
+            </p>
+          </li>
+          <li class="icon-list-my">
+            <div class="icons-description">
+              <svg class="icon" width="64" height="64">
+                <use href="./images/icon/symbol-defs.svg#icon-diagram"></use>
+              </svg>
+            </div>
+            <h2>Punctuality</h2>
+            <p class="text">
+              Bring the key message to the brand's audience for the best price
+              within the shortest possible time.
+            </p>
+          </li>
+          <li class="icon-list-my">
+            <div class="icons-description">
+              <svg class="icon" width="64" height="64">
+                <use href="./images/icon/symbol-defs.svg#icon-Vector"></use>
+              </svg>
+            </div>
+            <h2>Diligence</h2>
+            <p class="text">
+              Research and confirm brands that present the strongest digital
+              growth opportunities and minimize risk.
+            </p>
+          </li>
+          <li class="icon-list-my">
+            <div class="icons-description">
+              <svg class="icon" width="64" height="64">
+                <use href="./images/icon/symbol-defs.svg#icon-astronaut"></use>
+              </svg>
+            </div>
+            <h2>Technologies</h2>
+            <p class="text">
+              Design practice focused on digital experiences. We bring forth a
+              deep passion for problem-solving.
+            </p>
+          </li>
+        </ul>
+      </section>
+      <!-- ---------------------photo------------------------------- -->
+      <section class="photo">
+        <h2 >Our Team</h2>
+        <ul class="photo-list">
+          <li >
+            <img
+              src="./images/photo/Mark-1.jpg"
+              alt="Mark Guerrero"
+              srcset=""
+              width="264"
+              height="260"
+            />
+            <div class="card">
+              <h3>Mark Guerrero</h3>
+              <p class="text-photo">Product Designer</p>
+              <ul class="icons">
+                <li class="icons-photo">
+                  <a class="social-icons" href="https://www.instagram.com/" target="_blank">
+                    <svg class="social-icons-color" width="16" height="16">
+                      <use href="./images/icon/symbol-defs.svg#icon-instagram"></use>
                     </svg>
+                    
+                  </a>
                 </li>
-                <li>
-                    <svg class="icon">
-                        <use href = "./images/symbol-defs.svg#icon-diagram">
-
-                        </use>
+                <li class="icons-photo">
+                  <a class="social-icons" href="https://www.twitter.com/" target="_blank">
+                    <svg class="social-icons-color" width="16" height="16">
+                      <use href="./images/icon/symbol-defs.svg#icon-twitter"></use>
                     </svg>
+                  </a>
                 </li>
-                <li> 
-                    <svg class="icon">
-                        <use href = "./images/symbol-defs.svg#icon-Vector">
-
-                        </use>
-                    </svg >
-                </li>
-                <li>
-                    <svg class="icon">
-                        <use href = "./images/symbol-defs.svg#icon-Group">
-
-                        </use>
+                <li class="icons-photo">
+                  <a class="social-icons" href="https://www.facebook.com/" target="_blank">
+                    <svg class="social-icons-color" width="16" height="16">
+                      <use href="./images/icon/symbol-defs.svg#icon-facebook"></use>
                     </svg>
+                  </a>
                 </li>
-            </ul>
-        </section>
-        <section>
-            <ul>
-                <li>
-                    <h2>Strategy</h2>
-                    <p>
-                        Our goal is to identify the business problem to walk away with the perfect and creative
-                        solution.
-                    </p>
+                <li class="icons-photo">
+                  <a class="social-icons" href="https://www.linkedin.com/" target="_blank">
+                    <svg class="social-icons-color" width="16" height="16">
+                      <use href="./images/icon/symbol-defs.svg#icon-linkedin"></use>
+                    </svg>
+                  </a>
                 </li>
-                <li>
-                    <h2>Punctuality</h2>
-                    <p>
-                        Bring the key message to the brand's audience for the best price within the shortest possible
-                        time.
-                    </p>
-                </li>
-                <li>
-                    <h2>Diligence</h2>
-                    <p>
-                        Research and confirm brands that present the strongest digital growth opportunities and minimize
-                        risk.
-                    </p>
-                </li>
-                <li>
-                    <h2>Technologies</h2>
-                    <p>
-                        Design practice focused on digital experiences. We bring forth a deep passion for
-                        problem-solving.
-                    </p>
-                </li>
-
-            </ul>
-        </section>
+              </ul>
+            </div>
+           
+          </li>
+          <li class="photo-list">
+            <img
+              src="./images/photo/Tom-1.jpg"
+              alt="Tom Ford"
+              srcset=""
+              width="264"
+              height="260"
+            />
+            <div class="card">
+              <h3>Tom Ford</h3>
+              <p class="text-photo">Frontend Developer</p>
+              <ul class="icons">
+  <li class="icons-photo">
+    <a class="social-icons" href="https://www.instagram.com/" target="_blank">
+      <svg class="social-icons-color" width="16" height="16">
+        <use href="./images/icon/symbol-defs.svg#icon-instagram"></use>
+      </svg>
+      
+    </a>
+  </li>
+  <li class="icons-photo">
+    <a class="social-icons" href="https://www.twitter.com/" target="_blank">
+      <svg class="social-icons-color" width="16" height="16">
+        <use href="./images/icon/symbol-defs.svg#icon-twitter"></use>
+      </svg>
+    </a>
+  </li>
+  <li class="icons-photo">
+    <a class="social-icons" href="https://www.facebook.com/" target="_blank">
+      <svg class="social-icons-color" width="16" height="16">
+        <use href="./images/icon/symbol-defs.svg#icon-facebook"></use>
+      </svg>
+    </a>
+  </li>
+  <li class="icons-photo">
+    <a class="social-icons" href="https://www.linkedin.com/" target="_blank">
+      <svg class="social-icons-color" width="16" height="16">
+        <use href="./images/icon/symbol-defs.svg#icon-linkedin"></use>
+      </svg>
+    </a>
+  </li>
+</ul>
+            </div>
+          </li>
+          <li class="photo-list">
+            <img
+              src="./images/photo/Camila-1.jpg"
+              alt="Camila Garcia"
+              srcset=""
+              width="264"
+              height="260"
+            />
+            <div class="card">
+              <h3>Camila Garcia</h3>
+              <p class="text-photo">Marketing</p>
+              <ul class="icons">
+  <li class="icons-photo">
+    <a class="social-icons" href="https://www.instagram.com/" target="_blank">
+      <svg class="social-icons-color" width="16" height="16">
+        <use href="./images/icon/symbol-defs.svg#icon-instagram"></use>
+      </svg>
+      
+    </a>
+  </li>
+  <li class="icons-photo">
+    <a class="social-icons" href="https://www.twitter.com/" target="_blank">
+      <svg class="social-icons-color" width="16" height="16">
+        <use href="./images/icon/symbol-defs.svg#icon-twitter"></use>
+      </svg>
+    </a>
+  </li>
+  <li class="icons-photo">
+    <a class="social-icons" href="https://www.facebook.com/" target="_blank">
+      <svg class="social-icons-color" width="16" height="16">
+        <use href="./images/icon/symbol-defs.svg#icon-facebook"></use>
+      </svg>
+    </a>
+  </li>
+  <li class="icons-photo">
+    <a class="social-icons" href="https://www.linkedin.com/" target="_blank">
+      <svg class="social-icons-color" width="16" height="16">
+        <use href="./images/icon/symbol-defs.svg#icon-linkedin"></use>
+      </svg>
+    </a>
+  </li>
+</ul>
+            </div>
+          </li>
+          <li class="photo-list">
+            <img
+              src="./images/photo/Daniel-1.jpg"
+              alt="Daniel Wilson"
+              srcset=""
+              width="264"
+              height="260"
+            />
+            <div class="card">
+              <h3>Daniel Wilson</h3>
+              <p class="text-photo">UI Designer</p>
+              <ul class="icons">
+  <li class="icons-photo">
+    <a class="social-icons" href="https://www.instagram.com/" target="_blank">
+      <svg class="social-icons-color" width="16" height="16">
+        <use href="./images/icon/symbol-defs.svg#icon-instagram"></use>
+      </svg>
+      
+    </a>
+  </li>
+  <li class="icons-photo">
+    <a class="social-icons" href="https://www.twitter.com/" target="_blank">
+      <svg class="social-icons-color" width="16" height="16">
+        <use href="./images/icon/symbol-defs.svg#icon-twitter"></use>
+      </svg>
+    </a>
+  </li>
+  <li class="icons-photo">
+    <a class="social-icons" href="https://www.facebook.com/" target="_blank">
+      <svg class="social-icons-color" width="16" height="16">
+        <use href="./images/icon/symbol-defs.svg#icon-facebook"></use>
+      </svg>
+    </a>
+  </li>
+  <li class="icons-photo">
+    <a class="social-icons" href="https://www.linkedin.com/" target="_blank">
+      <svg class="social-icons-color" width="16" height="16">
+        <use href="./images/icon/symbol-defs.svg#icon-linkedin"></use>
+      </svg>
+    </a>
+  </li>
+</ul>
+            </div>
+          </li>
+        </ul>
+      </section>
     </main>
-    <footer>
-
-    </footer>
-</body>
-
+    <footer></footer>
+  </body>
 </html>
